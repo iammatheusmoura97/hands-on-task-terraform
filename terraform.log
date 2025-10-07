@@ -1,0 +1,57 @@
+2025-04-03T23:16:43.152Z [INFO]  Terraform version: 1.11.2
+2025-04-03T23:16:43.152Z [DEBUG] using github.com/hashicorp/go-tfe v1.70.0
+2025-04-03T23:16:43.152Z [DEBUG] using github.com/hashicorp/hcl/v2 v2.23.0
+2025-04-03T23:16:43.152Z [DEBUG] using github.com/hashicorp/terraform-svchost v0.1.1
+2025-04-03T23:16:43.152Z [DEBUG] using github.com/zclconf/go-cty v1.16.0
+2025-04-03T23:16:43.152Z [INFO]  Go runtime version: go1.23.3
+2025-04-03T23:16:43.152Z [INFO]  CLI args: []string{"terraform", "init"}
+2025-04-03T23:16:43.152Z [TRACE] Stdout is a terminal of width 161
+2025-04-03T23:16:43.152Z [TRACE] Stderr is a terminal of width 161
+2025-04-03T23:16:43.152Z [TRACE] Stdin is a terminal
+2025-04-03T23:16:43.152Z [DEBUG] Attempting to open CLI config file: /home/ec2-user/.terraformrc
+2025-04-03T23:16:43.152Z [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2025-04-03T23:16:43.152Z [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2025-04-03T23:16:43.152Z [DEBUG] ignoring non-existing provider search directory /home/ec2-user/.terraform.d/plugins
+2025-04-03T23:16:43.154Z [DEBUG] ignoring non-existing provider search directory /home/ec2-user/.local/share/terraform/plugins
+2025-04-03T23:16:43.154Z [DEBUG] ignoring non-existing provider search directory /usr/local/share/terraform/plugins
+2025-04-03T23:16:43.154Z [DEBUG] ignoring non-existing provider search directory /usr/share/terraform/plugins
+2025-04-03T23:16:43.154Z [INFO]  CLI command args: []string{"init"}
+2025-04-03T23:16:43.156Z [TRACE] Meta.Backend: no config given or present on disk, so returning nil config
+2025-04-03T23:16:43.156Z [TRACE] Meta.Backend: backend has not previously been initialized in this working directory
+2025-04-03T23:16:43.156Z [TRACE] Meta.Backend: using default local state only (no backend configuration, and no existing initialized backend)
+2025-04-03T23:16:43.156Z [TRACE] Meta.Backend: instantiated backend of type <nil>
+2025-04-03T23:16:43.156Z [TRACE] providercache.fillMetaCache: scanning directory .terraform/providers
+2025-04-03T23:16:43.157Z [TRACE] getproviders.SearchLocalDirectory: found registry.terraform.io/hashicorp/aws v4.67.0 for linux_amd64 at .terraform/providers/registry.terraform.io/hashicorp/aws/4.67.0/linux_amd64
+2025-04-03T23:16:43.157Z [TRACE] getproviders.SearchLocalDirectory: found registry.terraform.io/hashicorp/azurerm v3.0.0 for linux_amd64 at .terraform/providers/registry.terraform.io/hashicorp/azurerm/3.0.0/linux_amd64
+2025-04-03T23:16:43.157Z [TRACE] getproviders.SearchLocalDirectory: found registry.terraform.io/hashicorp/local v2.5.2 for linux_amd64 at .terraform/providers/registry.terraform.io/hashicorp/local/2.5.2/linux_amd64
+2025-04-03T23:16:43.157Z [TRACE] getproviders.SearchLocalDirectory: found registry.terraform.io/hashicorp/random v3.7.1 for linux_amd64 at .terraform/providers/registry.terraform.io/hashicorp/random/3.7.1/linux_amd64
+2025-04-03T23:16:43.157Z [TRACE] providercache.fillMetaCache: including .terraform/providers/registry.terraform.io/hashicorp/aws/4.67.0/linux_amd64 as a candidate package for registry.terraform.io/hashicorp/aws 4.67.0
+2025-04-03T23:16:43.157Z [TRACE] providercache.fillMetaCache: including .terraform/providers/registry.terraform.io/hashicorp/azurerm/3.0.0/linux_amd64 as a candidate package for registry.terraform.io/hashicorp/azurerm 3.0.0
+2025-04-03T23:16:43.157Z [TRACE] providercache.fillMetaCache: including .terraform/providers/registry.terraform.io/hashicorp/local/2.5.2/linux_amd64 as a candidate package for registry.terraform.io/hashicorp/local 2.5.2
+2025-04-03T23:16:43.157Z [TRACE] providercache.fillMetaCache: including .terraform/providers/registry.terraform.io/hashicorp/random/3.7.1/linux_amd64 as a candidate package for registry.terraform.io/hashicorp/random 3.7.1
+2025-04-03T23:16:45.194Z [TRACE] providercache.fillMetaCache: using cached result from previous scan of .terraform/providers
+2025-04-03T23:16:45.259Z [DEBUG] checking for provisioner in "."
+2025-04-03T23:16:45.261Z [DEBUG] checking for provisioner in "/usr/bin"
+2025-04-03T23:16:45.261Z [TRACE] Meta.Backend: backend <nil> does not support operations, so wrapping it in a local backend
+2025-04-03T23:16:45.261Z [TRACE] backend/local: state manager for workspace "default" will:
+ - read initial snapshot from terraform.tfstate
+ - write new snapshots to terraform.tfstate
+ - create any backup at terraform.tfstate.backup
+2025-04-03T23:16:45.261Z [TRACE] statemgr.Filesystem: reading initial snapshot from terraform.tfstate
+2025-04-03T23:16:45.262Z [TRACE] statemgr.Filesystem: read snapshot with lineage "66ed6665-c7c1-e447-c14e-4c5e99ed9064" serial 49
+2025-04-03T23:16:45.263Z [DEBUG] Service discovery for registry.terraform.io at https://registry.terraform.io/.well-known/terraform.json
+2025-04-03T23:16:45.266Z [TRACE] HTTP client GET request to https://registry.terraform.io/.well-known/terraform.json
+2025-04-03T23:16:45.300Z [DEBUG] GET https://registry.terraform.io/v1/providers/hashicorp/aws/versions
+2025-04-03T23:16:45.300Z [TRACE] HTTP client GET request to https://registry.terraform.io/v1/providers/hashicorp/aws/versions
+2025-04-03T23:16:45.312Z [DEBUG] GET https://registry.terraform.io/v1/providers/hashicorp/random/versions
+2025-04-03T23:16:45.312Z [TRACE] HTTP client GET request to https://registry.terraform.io/v1/providers/hashicorp/random/versions
+2025-04-03T23:16:45.320Z [TRACE] providercache.fillMetaCache: scanning directory .terraform/providers
+2025-04-03T23:16:45.320Z [TRACE] getproviders.SearchLocalDirectory: found registry.terraform.io/hashicorp/aws v4.67.0 for linux_amd64 at .terraform/providers/registry.terraform.io/hashicorp/aws/4.67.0/linux_amd64
+2025-04-03T23:16:45.320Z [TRACE] getproviders.SearchLocalDirectory: found registry.terraform.io/hashicorp/azurerm v3.0.0 for linux_amd64 at .terraform/providers/registry.terraform.io/hashicorp/azurerm/3.0.0/linux_amd64
+2025-04-03T23:16:45.320Z [TRACE] getproviders.SearchLocalDirectory: found registry.terraform.io/hashicorp/local v2.5.2 for linux_amd64 at .terraform/providers/registry.terraform.io/hashicorp/local/2.5.2/linux_amd64
+2025-04-03T23:16:45.320Z [TRACE] getproviders.SearchLocalDirectory: found registry.terraform.io/hashicorp/random v3.7.1 for linux_amd64 at .terraform/providers/registry.terraform.io/hashicorp/random/3.7.1/linux_amd64
+2025-04-03T23:16:45.321Z [TRACE] providercache.fillMetaCache: including .terraform/providers/registry.terraform.io/hashicorp/aws/4.67.0/linux_amd64 as a candidate package for registry.terraform.io/hashicorp/aws 4.67.0
+2025-04-03T23:16:45.321Z [TRACE] providercache.fillMetaCache: including .terraform/providers/registry.terraform.io/hashicorp/azurerm/3.0.0/linux_amd64 as a candidate package for registry.terraform.io/hashicorp/azurerm 3.0.0
+2025-04-03T23:16:45.321Z [TRACE] providercache.fillMetaCache: including .terraform/providers/registry.terraform.io/hashicorp/local/2.5.2/linux_amd64 as a candidate package for registry.terraform.io/hashicorp/local 2.5.2
+2025-04-03T23:16:45.321Z [TRACE] providercache.fillMetaCache: including .terraform/providers/registry.terraform.io/hashicorp/random/3.7.1/linux_amd64 as a candidate package for registry.terraform.io/hashicorp/random 3.7.1
+2025-04-03T23:16:46.676Z [TRACE] providercache.fillMetaCache: using cached result from previous scan of .terraform/providers
